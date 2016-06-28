@@ -8,6 +8,6 @@ The project achieves the following aims:
 * Providing means to digitally complete required paperwork
 * Archiving and searching digital paperwork
 
-The project is coded in Microsoft Visual Basic .NET and inter-operates extensively with Microsoft's Access, Excel and Word applications. 
+The project is coded in Microsoft Visual Basic .NET and inter-operates extensively with Microsoft's Access, Excel and Word applications. It also makes use of Newtonsoft's JSON.NET framework, found at http://www.newtonsoft.com/json 
 
 Project documentation is also included in this repository.
