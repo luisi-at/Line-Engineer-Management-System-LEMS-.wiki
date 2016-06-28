@@ -1,7 +1,6 @@
-# Line Engineer Management System
-# LEMS
+# Line Engineer Management System (LEMS)
 
-### This was the software engineering project undertaken for the COMP4 component of AQA A-Level Computing and was written for Department 251  
+This was the software engineering project undertaken for the COMP4 component of AQA A-Level Computing and was written for Delta Airlines Line Maintenance at London Heathrow Airport (Dept. 251).  
 
 The project achieves the following aims:
 * Scheduling Engineers to shifts
